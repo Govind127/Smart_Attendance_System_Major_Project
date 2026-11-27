@@ -199,9 +199,9 @@ Contributions are welcome!
 ## 📄 License
 This project is licensed under the MIT License.
 
-## 👨‍💻 Author
+## 👨‍💻 Collaborated With My Friend and Co-Author
 **Atharva Santosh Patil**  
-Final Year B.Sc. Data Science Project
+Final Year B.Sc. Data Science Honours
 
 ## ⭐ Support
 If you found this project useful, please consider giving it a ⭐ on GitHub.  
